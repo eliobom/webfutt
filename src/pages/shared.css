@@ -1,0 +1,92 @@
+/* Shared styles for all list pages */
+.players-page, .teams-page, .matches-page, .trainings-page, .posts-page, .statistics-page, .coaches-page {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.matches-page .score {
+  background: #1f2937;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.trainings-page .duration {
+  background: #14b8a620;
+  color: #14b8a6;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.stats-section {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  margin-top: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.stats-section h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 20px;
+}
+
+.top-scorers {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.scorer-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  background: #f9fafb;
+  border-radius: 8px;
+}
+
+.scorer-rank {
+  width: 32px;
+  height: 32px;
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.scorer-name {
+  flex: 1;
+  font-weight: 500;
+  color: #1f2937;
+}
+
+.scorer-jersey {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.scorer-goals {
+  background: #22c55e20;
+  color: #22c55e;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.empty-message {
+  text-align: center;
+  color: #6b7280;
+  padding: 40px;
+}
